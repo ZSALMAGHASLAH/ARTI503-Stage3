@@ -1,0 +1,9 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "architecture": "AMD64",
+  "logical_cores": 12,
+  "os": "Windows 10",
+  "python": "3.11.2",
+  "physical_cores": 10,
+  "ram_gb": 7.7
+}

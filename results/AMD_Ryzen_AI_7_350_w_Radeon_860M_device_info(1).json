@@ -1,0 +1,9 @@
+{
+  "cpu": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+  "architecture": "AMD64",
+  "logical_cores": 16,
+  "os": "Windows 11",
+  "python": "3.14.6",
+  "physical_cores": 8,
+  "ram_gb": 15.1
+}
